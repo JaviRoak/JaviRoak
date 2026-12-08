@@ -84,7 +84,7 @@
         <img src="./assets/grandma-game.png" width="150" height="150" alt="Catch the Cat" /><br/>
         <b>Catch the Cat</b>
       </a><br/>
-      <sub>2025 · 4M+ visits</sub>
+      <sub>2025 · 5M+ visits</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://www.roblox.com/games/93713441809953/Build-a-Bird-Nest">
