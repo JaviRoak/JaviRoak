@@ -50,6 +50,10 @@
     <td width="220"><b><a href="https://javiroak.github.io/PaletteEditor/">Palette Editor</a></b></td>
     <td>A simple web, that solves me a very specific task.</td>
   </tr>
+  <tr>
+    <td width="220"><b><a href="https://erikapolanco.com//">Portafolio Erika Polanco</a></b></td>
+    <td>Graphic designer portafolio.</td>
+  </tr>
 </table>
 </div>
 
